@@ -4,8 +4,9 @@
 
 This repository contains the reproducible MATLAB code for the numerical experiments presented in the paper:
 
-**"Identification of a Point Source in the Heat Equation from Sparse Boundary Measurements"**
-
+**[Identification of a Point Source in the Heat Equation from Sparse Boundary Measurements](https://doi.org/10.1137/26M1840659)**  
+*Fangyu Gong, Bangti Jin, Yavar Kian, and Sizhe Liu*  
+*SIAM Journal on Mathematical Analysis*, Vol. 58, No. 5, pp. 5076–5099, 2026. ([arXiv:2603.09248](https://arxiv.org/abs/2603.09248))
 
 ## Prerequisites
 
